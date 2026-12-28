@@ -1,7 +1,7 @@
 
 \
-- **Name & Student ID:** [Jesse Dylan Baffour Kyei] \'97 22447182\
-- **Repo:** https://github.com/[your-username]/dcit201-assignment1-java-22447182\
+- **Name & Student ID:** Jesse Dylan Baffour Kyei \'97 22447182\
+- **Repo:** https://github.com/Jesse-22447182/dcit201-assignment1-java-22447182\
 \
 ## Run\
 - `question1`: `javac *.java && java WalletTest`\

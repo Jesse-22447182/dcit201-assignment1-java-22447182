@@ -1,16 +1,7 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2709
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-{\info
-{\author \uc0\u55349 \u56693 \u55349 \u56714 \u55349 \u56728 \u55349 \u56728 \u55349 \u56714  \u55349 \u56687 \u55349 \u56734 \u55349 \u56721 \u55349 \u56710 \u55349 \u56723 }
-{\*\company Uhh I Don't Know }}\paperw11900\paperh16840\margl1440\margr1440\vieww28600\viewh18000\viewkind0
-\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
 
-\f0\fs24 \cf0  dict201-assignment1-java-22447182\
 \
-- **Name & Student ID:** [Jesse Dylan Balfour Kyei] \'97 22447182\
-- **Repo:** https://github.com/[your-username]/dict201-assignment1-java-22447182\
+- **Name & Student ID:** [Jesse Dylan Baffour Kyei] \'97 22447182\
+- **Repo:** https://github.com/[your-username]/dcit201-assignment1-java-22447182\
 \
 ## Run\
 - `question1`: `javac *.java && java WalletTest`\
